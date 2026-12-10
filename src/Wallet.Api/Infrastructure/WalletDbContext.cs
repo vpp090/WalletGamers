@@ -32,6 +32,8 @@ public class WalletDbContext(DbContextOptions<WalletDbContext> options) : DbCont
             e.Property(t => t.ReferenceTransactionId).HasColumnName("reference_transaction_id");
             e.Property(t => t.CreatedAt).HasColumnName("created_at");
             e.HasIndex(t => t.PlayerId).HasDatabaseName("ix_transactions_player_id");
+            e.HasOne<Account>().WithMany().HasForeignKey(t => t.PlayerId)
+                .OnDelete(DeleteBehavior.Restrict).HasConstraintName("fk_transactions_accounts_player_id");
             e.HasIndex(t => t.ReferenceTransactionId).IsUnique().HasFilter("type = 'Cancel'").HasDatabaseName("ux_transactions_cancel_reference");
         });
     }

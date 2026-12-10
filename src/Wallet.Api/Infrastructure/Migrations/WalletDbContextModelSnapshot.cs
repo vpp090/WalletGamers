@@ -93,6 +93,16 @@ namespace Wallet.Api.Infrastructure.Migrations
 
                     b.ToTable("transactions", (string)null);
                 });
+
+            modelBuilder.Entity("Wallet.Api.Domain.LedgerTransaction", b =>
+                {
+                    b.HasOne("Wallet.Api.Domain.Account", null)
+                        .WithMany()
+                        .HasForeignKey("PlayerId")
+                        .OnDelete(DeleteBehavior.Restrict)
+                        .IsRequired()
+                        .HasConstraintName("fk_transactions_accounts_player_id");
+                });
 #pragma warning restore 612, 618
         }
     }
