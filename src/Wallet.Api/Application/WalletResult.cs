@@ -1,4 +1,4 @@
-namespace Wallet.Api.Domain;
+namespace Wallet.Api.Application;
 
 public sealed record WalletResult(string TransactionId, long BalanceCents, WalletError? Error)
 {

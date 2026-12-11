@@ -1,5 +1,5 @@
 using Microsoft.AspNetCore.Mvc;
-using Wallet.Api.Domain;
+using Wallet.Api.Application;
 
 namespace Wallet.Api.Controllers;
 
