@@ -2,6 +2,7 @@ using Microsoft.EntityFrameworkCore;
 using Npgsql;
 using Wallet.Api.Domain;
 using Wallet.Api.Infrastructure;
+using WalletGamers.Shared;
 
 namespace Wallet.Api.Application;
 

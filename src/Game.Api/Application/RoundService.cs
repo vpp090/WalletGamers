@@ -3,6 +3,7 @@ using Game.Api.Infrastructure;
 using Game.Api.Infrastructure.Wallet;
 using Microsoft.EntityFrameworkCore;
 using Npgsql;
+using WalletGamers.Shared;
 
 namespace Game.Api.Application;
 

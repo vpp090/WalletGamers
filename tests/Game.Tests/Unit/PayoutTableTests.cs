@@ -1,5 +1,6 @@
 using FluentAssertions;
 using Game.Api.Domain;
+using WalletGamers.Shared;
 
 namespace Game.Tests.Unit;
 

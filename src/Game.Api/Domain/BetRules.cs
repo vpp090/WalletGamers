@@ -1,3 +1,5 @@
+using WalletGamers.Shared;
+
 namespace Game.Api.Domain;
 
 public static class BetRules

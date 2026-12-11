@@ -1,6 +1,7 @@
 using Microsoft.AspNetCore.Mvc;
 using Wallet.Api.Application;
 using Wallet.Api.Domain;
+using WalletGamers.Shared;
 
 namespace Wallet.Api.Controllers;
 

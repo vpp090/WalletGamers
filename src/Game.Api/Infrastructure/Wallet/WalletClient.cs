@@ -4,6 +4,7 @@ using Game.Api.Domain;
 using Microsoft.Extensions.Configuration;
 using Polly.CircuitBreaker;
 using Polly.Timeout;
+using WalletGamers.Shared;
 
 namespace Game.Api.Infrastructure.Wallet;
 

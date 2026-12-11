@@ -5,6 +5,7 @@ using Game.Api.Domain;
 using Game.Api.Infrastructure.Wallet;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
+using WalletGamers.Shared;
 
 namespace Game.Tests.Unit;
 

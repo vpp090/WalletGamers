@@ -1,4 +1,4 @@
-namespace Wallet.Api.Domain;
+namespace WalletGamers.Shared;
 
 public readonly record struct Money(long Cents)
 {

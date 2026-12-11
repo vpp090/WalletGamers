@@ -1,4 +1,5 @@
 using Game.Api.Domain;
+using WalletGamers.Shared;
 
 namespace Game.Api.Infrastructure.Wallet;
 
